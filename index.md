@@ -12,6 +12,8 @@ To manage user accounts and premium features
 To communicate important service updates
 To ensure platform security and integrity
 In-App Purchases
+Auto-Renewable Subscription
+Athletic Nexus offers a Premium Athlete Profile subscription at $5.99 per month. Payment is charged to your Apple ID account at confirmation of purchase. Your subscription automatically renews unless canceled at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current period. You can manage and cancel your subscription by going to your account settings on the App Store after purchase.
 All payments are processed securely through Apple’s App Store. Athletic Nexus does not store payment card details.
 Third-Party Services
 We may use trusted third-party services (such as analytics and subscription management providers) to support app functionality. These services are required to protect your information.
