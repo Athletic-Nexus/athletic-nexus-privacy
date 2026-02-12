@@ -1,5 +1,5 @@
 Privacy Policy for Athletic Nexus
-Last updated: January 2026
+Last updated: February 2026
 Athletic Nexus LLC (“Athletic Nexus,” “we,” “our,” or “us”) respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use the Athletic Nexus mobile application.
 Information We Collect
 Account information (name, email, role as athlete or coach)
